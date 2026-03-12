@@ -1,0 +1,74 @@
+body { 
+    margin: 0; 
+    overflow: hidden; 
+    background: #87CEEB; 
+    font-family: 'Arial Black', sans-serif; 
+    touch-action: none; 
+}
+
+#game-container { position: relative; width: 100vw; height: 100vh; }
+
+#hud {
+    position: absolute; 
+    top: 15px; 
+    left: 50%;
+    transform: translateX(-50%);
+    color: white; 
+    background: rgba(0,0,0,0.6); 
+    padding: 10px 25px; 
+    border-radius: 50px; 
+    z-index: 10;
+    border: 2px solid #fff;
+    white-space: nowrap;
+}
+
+.controls { 
+    position: absolute; 
+    bottom: 40px; 
+    width: 100%; 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 0 20px; 
+    box-sizing: border-box; 
+    z-index: 20;
+}
+
+.move-group, .action-group { display: flex; gap: 15px; }
+
+.btn-3d {
+    width: 85px;
+    height: 85px;
+    cursor: pointer;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #fdfdfd;
+    color: #333;
+    box-shadow: 0 8px 0 #bbb, 0 15px 20px rgba(0,0,0,0.3);
+    transition: all 0.1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-3d:active {
+    box-shadow: 0 2px 0 #bbb;
+    transform: translateY(6px);
+}
+
+.btn-red {
+    background: #ff4757;
+    color: white;
+    box-shadow: 0 8px 0 #b33939;
+}
+.btn-red:active { box-shadow: 0 2px 0 #b33939; }
+
+.btn-blue {
+    background: #1e90ff;
+    color: white;
+    box-shadow: 0 8px 0 #0984e3;
+}
+.btn-blue:active { box-shadow: 0 2px 0 #0984e3; }
+
+#btn-left, #btn-right { font-size: 30px; }

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Krumblet - Full Game</title>
+    <link rel="stylesheet" href="krumblet.css">
+</head>
+<body>
+
+<div id="game-container">
+    <div id="hud">
+        <b>PONTOS:</b> <span id="score">0</span> | 
+        <b>ESMERALDAS:</b> <span id="gems">0</span>/4
+    </div>
+    
+    <canvas id="canvas"></canvas>
+
+    <div class="controls">
+        <div class="move-group">
+            <button class="btn-3d" id="btn-left">◀</button>
+            <button class="btn-3d" id="btn-right">▶</button>
+        </div>
+        <div class="action-group">
+            <button class="btn-3d btn-red" id="btn-attack">ATACAR</button>
+            <button class="btn-3d btn-blue" id="btn-jump">PULAR ↑</button>
+        </div>
+    </div>
+</div>
+
+<script src="Krumblet.js"></script>
+</body>
+</html>
